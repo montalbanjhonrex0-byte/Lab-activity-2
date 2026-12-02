@@ -1,4 +1,8 @@
-public class Truck extends Vehicle {
+package vehicles;
+
+import contracts.Serviceable;
+
+public class Truck extends Vehicle implements Serviceable {
     private int numberOfWheels; 
 
     public Truck(String brand, String model, int year, int numberOfWheels) {

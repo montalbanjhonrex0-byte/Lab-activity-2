@@ -1,3 +1,7 @@
+package vehicles;
+
+import contracts.Serviceable;
+
 public abstract class Vehicle implements Serviceable {
     private String brand;
     private String model;

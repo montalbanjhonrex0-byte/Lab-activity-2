@@ -1,4 +1,8 @@
-public class Motorcycle extends Vehicle {
+package vehicles;
+
+import contracts.Serviceable;
+
+public class Motorcycle extends Vehicle implements Serviceable {
     private String type; 
 
     public Motorcycle(String brand, String model, int year, String type) {
